@@ -2,6 +2,8 @@
 
 Simulation scripts and Jupyter notebooks used in my master's thesis.
 
+Some more figures are available in the [Plots](Plots/) folder for readers who are too curious and does not have enough patient to wait or computing resources needed to run the simulations themselves.
+
 ## Main files
 
 | File | Purpose |
@@ -9,6 +11,7 @@ Simulation scripts and Jupyter notebooks used in my master's thesis.
 | `NVsolver_gpu_speed_prime.py` | Main solver used for most simulations. |
 | `NVsolver_gpu_speedre_new_prime.py` | Used to repeat the last run. |
 | Jupyter notebooks (`.ipynb`) | Used to analyse simulation results and produce figures. |
+| [Plots/](Plots/) | Precomputed simulation figures. |
 
 ## Requirements
 
@@ -68,3 +71,9 @@ point to the saved simulation results, and run the cells in order.
 
 The notebooks are used for analysing the results and generating the figures
 presented in the thesis.
+
+## Precomputed simulation plots
+
+The `Plots/` folder contains extra plots from the numerical simulations used in this thesis. It is provided for readers who are too curious and have thin patient that cannot wait for the simulation or who do not have access to computing resources needed to run the simulations themselves.
+
+The PDF figures include flow visualisations, energy spectra, energy and dissipation histories, phase diagnostics, and normalised perturbation production and dissipation rates of more parameters than the plots shown in the thesis. The filenames indicate the simulation parameters and the quantities plotted.
